@@ -1,9 +1,9 @@
 Would this be a good place to keep notes about our project?
 
 List of things to do
-1 first this
-1 then this
-1 later this
+-first this
+-then this
+-later this
 
 Here's a note about the structure of the code
 ````
